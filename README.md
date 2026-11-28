@@ -13,7 +13,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<h1>¡Hola! Me llamo Jorge 👋</h1>
+<h1>¡Hola!👋</h1>
 <p>Soy técnico en Desarrollo de Aplicaciones Web y actualmente estoy estudiando el grado de Ingeniería Informática en la UOC.</p>
 <p>Desde que estudié PHP en el ciclo, me di cuenta de lo que me apasiona es el backend, aunque también siento mucha curiosidad por el frontend.</p>
 
